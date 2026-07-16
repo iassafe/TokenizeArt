@@ -1,0 +1,11 @@
+{
+  "name": "42 TokenizeArt #2",
+  "description": "An original generative artwork created for the 42 School TokenizeArt project.",
+  "image": "ipfs://bafybeifikyqs7zcwuvz5bksase4thp5sla3zfm3thm3k4jgzf4wcstfr7q",
+  "artist": "iassafe",
+  "attributes": [
+    { "trait_type": "Project", "value": "TokenizeArt" },
+    { "trait_type": "Blockchain", "value": "Ethereum (Sepolia)" },
+    { "trait_type": "Standard", "value": "ERC-721" }
+  ]
+}
